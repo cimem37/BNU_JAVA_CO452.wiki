@@ -3,7 +3,7 @@ Welcome to CW1 Assessment: Testing by Brunaldo Cimo
 ## Song List App
 This is a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music. The basic application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played.  
   
-## M̲a̲i̲n̲ ̲F̲e̲a̲t̲u̲r̲e̲s̲
+## Main Features
 
 
 The application has the following features:
