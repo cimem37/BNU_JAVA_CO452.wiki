@@ -23,7 +23,7 @@ Insert sufficient screen shots to illustrate that all the features work.
 
 
 ### Starting section ( before printing songs option / (1) )
-![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/7bc3cc72049b91229e117abc8c597bff4eb2bb7f/images/testing%20evidence%201.png)
+[![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/754078649a9823ce0d759840e4353033991e31e4/images/1.png)
 
 ### User insert Yes / display list / (2)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/7bc3cc72049b91229e117abc8c597bff4eb2bb7f/images/testing%20evidence%202.png)
