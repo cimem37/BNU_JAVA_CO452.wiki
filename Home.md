@@ -56,6 +56,7 @@ Insert sufficient screen shots to illustrate that all the features work.
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/6686a28e447a192a0c876974be2418cbf1db8697/images/12.png)
 
 ### Song list filtered based on user input of minimum play count / views successfully! /  Print a list of songs over a given number of plays (13)
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/bd33464ecede943fbc8c6443636444b0083a1df8/images/13.png)
 
 ### Black Box Tests on Menu Choice
 
