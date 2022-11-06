@@ -21,11 +21,9 @@ The application has the following features:
 ## Testing
 Insert sufficient screen shots to illustrate that all the features work.
 
-### Main Menu
-![Main Menu Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/MainMenu.png)
 
-### Main Menu Print All Songs
-![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
+### Starting section ( before printing songs option / (1) )
+[![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)](https://github.com/cimem37/BNU_JAVA_CO452/blob/7bc3cc72049b91229e117abc8c597bff4eb2bb7f/images/testing%20evidence%201.png)
 
 ### Add Song
 ![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
