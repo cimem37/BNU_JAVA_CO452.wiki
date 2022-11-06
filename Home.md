@@ -12,7 +12,10 @@ The application has the following features:
 3. Print a list of all the songs stored
 4. Print a list of songs over a given number of plays
 
-## Testing
+###Constructor 
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/89d589d6dca70554ff97e28f424883a75b7d5114/images/constructor.png)
+
+### Testing
 Insert sufficient screen shots to illustrate that all the features work.
 
 
@@ -79,8 +82,8 @@ a value that is not a valid integer.
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Remove Song | id = 3 | Song 3 removed |  |  |
-| Remove Song | id = 33 | Error Message |  |  |
+| Remove Song | Song name = The Final Countdown | song removed |  |  |
+| Remove Song | Song name = My mother told me | Error Message / no deletion |  |  |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
