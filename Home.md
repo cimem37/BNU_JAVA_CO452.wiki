@@ -37,6 +37,9 @@ Insert sufficient screen shots to illustrate that all the features work.
 ### Program requests play count / user inputs number / adding song to the list (6)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/7b96367108997a4e9f246a3006f68b01dc9357ee/images/6.png)
 
+### Song succesfully listed 
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/a67968ea1af2698cb1553fa543eb7b603b2c8aba/images/7.png)
+
 ### Add Song
 ![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
 
