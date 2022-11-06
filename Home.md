@@ -33,6 +33,10 @@ Insert sufficient screen shots to illustrate that all the features work.
 
 ### User adds the artist-singer to terminal / adding song to the list (5)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/46cfe58ee674ab1af9462423451608fe074f1551/images/5.png)
+
+### Program requests play count / user inputs number / adding song to the list (6)
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/7b96367108997a4e9f246a3006f68b01dc9357ee/images/6.png)
+
 ### Add Song
 ![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
 
