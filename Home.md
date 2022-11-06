@@ -40,8 +40,8 @@ Insert sufficient screen shots to illustrate that all the features work.
 ### Song successfully listed as we can see on bottom (7)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/a67968ea1af2698cb1553fa543eb7b603b2c8aba/images/7.png)
 
-### Add Song
-![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
+### Remove song from list function ( user inserts "yes" to initiate ) - (8)
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/b328da8070d45ded92dc15bc21f88a75b8a2f945/images/8.png)
 
 ### Delete Song
 ![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
