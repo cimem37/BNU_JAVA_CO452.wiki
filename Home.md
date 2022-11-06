@@ -40,20 +40,22 @@ Insert sufficient screen shots to illustrate that all the features work.
 ### Song successfully listed as we can see on bottom - (7)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/a67968ea1af2698cb1553fa543eb7b603b2c8aba/images/7.png)
 
-### Remove song from list function ( user inserts "yes" to initiate ) - (8)
+### Remove song from list function ( user inserts "yes" to initiate ) /  Remove a song from the list of songs - (8)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/b328da8070d45ded92dc15bc21f88a75b8a2f945/images/8.png)
 
-### User inputs the song he wants to be deleted from the list / song removal - (9)
+### User inputs the song he wants to be deleted from the list /  Remove a song from the list of songs - (9)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/cb13b4e1ec75ac38686a92a6163cb7fff87e1905/images/9.png)
 
-### Song Successfully deleted from the list as we can see on bottom / song removal - (10)
+### Song Successfully deleted from the list as we can see on bottom /  Remove a song from the list of songs - (10)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/6c2a8daafa35fe4463c46d354056b02430ee2c8c/images/10.png)
 
-### Filer function option ( for if user wants to filter songs based on a minimum of his choice amount of views ) if he inserts "yes" as an input answer process will commence (11)
+### /  Print a list of songs over a given number of plays ( for if user wants to filter songs based on a minimum of his choice amount of views ) if he inserts "yes" as an input answer process will commence (11)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/f499cbc4dfc5cec8dc28fce2ee4b72a104fa6477/images/11.png)
 
 ### User inserts desired minimum play count number /  Print a list of songs over a given number of plays (12)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/6686a28e447a192a0c876974be2418cbf1db8697/images/12.png)
+
+### Song list filtered based on user input of minimum play count / views successfully! /  Print a list of songs over a given number of plays (13)
 
 ### Black Box Tests on Menu Choice
 
