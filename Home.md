@@ -49,6 +49,9 @@ Insert sufficient screen shots to illustrate that all the features work.
 ### Song Successfully deleted from the list as we can see on bottom / song removal - (10)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/6c2a8daafa35fe4463c46d354056b02430ee2c8c/images/10.png)
 
+### Filer function option ( for if user wants to filter songs based on a minimum of his choice amount of views ) if he inserts "yes" as an input answer process will commence (11)
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/f499cbc4dfc5cec8dc28fce2ee4b72a104fa6477/images/11.png)
+
 ### Black Box Tests on Menu Choice
 
 You need to test all the valid choices in the menu such as 1 to 5 and a values < 1 and > 5, and
