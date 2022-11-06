@@ -52,6 +52,9 @@ Insert sufficient screen shots to illustrate that all the features work.
 ### Filer function option ( for if user wants to filter songs based on a minimum of his choice amount of views ) if he inserts "yes" as an input answer process will commence (11)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/f499cbc4dfc5cec8dc28fce2ee4b72a104fa6477/images/11.png)
 
+### User inserts desired minimum play count number /  Print a list of songs over a given number of plays (12)
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/6686a28e447a192a0c876974be2418cbf1db8697/images/12.png)
+
 ### Black Box Tests on Menu Choice
 
 You need to test all the valid choices in the menu such as 1 to 5 and a values < 1 and > 5, and
