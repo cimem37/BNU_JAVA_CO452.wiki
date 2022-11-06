@@ -1,8 +1,5 @@
 Welcome to CW1 Assessment: Testing by Brunaldo Cimo 
 
-
-![test1](https://github.com/cimem37/BNU_JAVA_CO452/blob/main/images/test1.png.png)
-
 ## Song List App
 This is a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music. The basic application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played.  
   
