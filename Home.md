@@ -24,6 +24,12 @@ Insert sufficient screen shots to illustrate that all the features work.
 
 ### User insert Yes / display list / (2)
 [![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/a06ab272ddf12d61c6ba8e36e3a3adda84f7576a/images/2.png)
+
+### User inputs "Yes" / display list (3)
+[![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/a51e7162311925ea940dabb1a77781b1ffd92a68/images/3.png)
+
+
+
 ### Add Song
 ![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
 
