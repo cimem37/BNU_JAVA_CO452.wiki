@@ -19,34 +19,34 @@ The application has the following features:
 Insert sufficient screen shots to illustrate that all the features work.
 
 
-### Starting section ( before printing songs option / (1) )
+### Starting section ( before printing songs option - (1) )
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/754078649a9823ce0d759840e4353033991e31e4/images/1.png)
 
-### User insert Yes / display list / (2)
+### User insert Yes / display list - (2)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/a06ab272ddf12d61c6ba8e36e3a3adda84f7576a/images/2.png)
 
-### User inputs "Yes" / adding a song to the list(3)
+### User inputs "Yes" / adding a song to the list - (3)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/a51e7162311925ea940dabb1a77781b1ffd92a68/images/3.png)
 
-### Program requests song name / adding a song to the list(4)
+### Program requests song name / adding a song to the list - (4)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/0ff1d9b6959814b042cd765ceed6ced6aca94a20/images/4.png)
 
-### User adds the artist-singer to terminal / adding song to the list (5)
+### User adds the artist-singer to terminal / adding song to the list - (5)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/46cfe58ee674ab1af9462423451608fe074f1551/images/5.png)
 
-### Program requests play count / user inputs number / adding song to the list (6)
+### Program requests play count / user inputs number / adding song to the list - (6)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/7b96367108997a4e9f246a3006f68b01dc9357ee/images/6.png)
 
-### Song successfully listed as we can see on bottom (7)
+### Song successfully listed as we can see on bottom - (7)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/a67968ea1af2698cb1553fa543eb7b603b2c8aba/images/7.png)
 
 ### Remove song from list function ( user inserts "yes" to initiate ) - (8)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/b328da8070d45ded92dc15bc21f88a75b8a2f945/images/8.png)
 
-### User inputs the song he wants to be deleted from the list / song removal (9)
+### User inputs the song he wants to be deleted from the list / song removal - (9)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/cb13b4e1ec75ac38686a92a6163cb7fff87e1905/images/9.png)
 
-### Song Successfully deleted from the list as we can see on bottom
+### Song Successfully deleted from the list as we can see on bottom / song removal - (10)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/6c2a8daafa35fe4463c46d354056b02430ee2c8c/images/10.png)
 
 ### Black Box Tests on Menu Choice
