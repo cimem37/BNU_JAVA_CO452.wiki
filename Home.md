@@ -43,8 +43,8 @@ Insert sufficient screen shots to illustrate that all the features work.
 ### Remove song from list function ( user inserts "yes" to initiate ) - (8)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/b328da8070d45ded92dc15bc21f88a75b8a2f945/images/8.png)
 
-### Delete Song
-![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
+### User inputs the song he wants to be deleted from the list / song removal (9)
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/cb13b4e1ec75ac38686a92a6163cb7fff87e1905/images/9.png)
 
 ### Print Top Songs
 ![Print Top Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintTopSongs.png)
