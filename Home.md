@@ -15,6 +15,9 @@ The application has the following features:
 ###Constructor 
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/89d589d6dca70554ff97e28f424883a75b7d5114/images/constructor.png)
 
+### Removal tool from Songs.java page
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/beeef1eb09bea958384e62497759b944844f0725/images/removal%20song%20tool%20javatab2.png)
+
 ### Testing
 Insert sufficient screen shots to illustrate that all the features work.
 
