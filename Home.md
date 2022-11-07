@@ -29,6 +29,8 @@ The application has the following features:
 
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/2df7a1fd7062eb31dc2bd56007d835c77d98a87b/images/adding%20song%20code%203.png)
 
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/2df7a1fd7062eb31dc2bd56007d835c77d98a87b/images/removing%20song%20code%204.png)
+
 
 ### Testing
 Insert sufficient screen shots to illustrate that all the features work.
