@@ -23,7 +23,7 @@ The application has the following features:
 
 ###Tunes main code 
 -Questions if you would like to see the Song list and displays after yes as input answer by terminal-
-![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/commit/c3872a0dc33a9e4566d9c146627a4563978ccc93)
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/c3872a0dc33a9e4566d9c146627a4563978ccc93/images/TunesMain%20page%201.png)
 
 ### Testing
 Insert sufficient screen shots to illustrate that all the features work.
