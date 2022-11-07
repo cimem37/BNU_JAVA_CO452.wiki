@@ -101,12 +101,9 @@ Insert sufficient screen shots to illustrate that all the features work.
 | Print Top Songs | play count = 30,000,000,000 | 9 Songs Printed |9 total songs were printed   |   |
 
 ## Evaluation
-The student should add five limitations or useful extensions that could be added to the application
 
 1. It would be an improvement to add an GUI ( Graphical User Interface ) ( useful extensions )
 2. By design the application needs to have all songs inputted manually on the code / there is no option of many users adding multiple songs nor the space required for this idea. ( limitation )
 3. I could manage to create a better program ( limitation )
 4. It would be an improvement if the system could actually play the songs . ( useful extensions / limitation )
 5. It would be an improvement to be able to have an online list of the top most listened songs of the users of the application .  ( useful extensions )
-
-come to the BNU_JAVA_CO452 wiki!
