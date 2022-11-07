@@ -25,7 +25,7 @@ The application has the following features:
 -Questions if you would like to see the Song list and displays after yes as input answer by terminal-
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/c3872a0dc33a9e4566d9c146627a4563978ccc93/images/TunesMain%20page%201.png)
 
-![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/commit/5cc7622b7caec92a4557ed47a62bec6164152b2e)
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/5cc7622b7caec92a4557ed47a62bec6164152b2e/images/print%20songs%20tunes%20main%20code.png)
 
 ### Testing
 Insert sufficient screen shots to illustrate that all the features work.
