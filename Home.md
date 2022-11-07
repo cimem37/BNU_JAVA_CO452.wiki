@@ -31,6 +31,9 @@ The application has the following features:
 
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/2df7a1fd7062eb31dc2bd56007d835c77d98a87b/images/removing%20song%20code%204.png)
 
+![image](https://user-images.githubusercontent.com/76502749/200206010-ec387ace-f6f9-4d8c-b432-63ff5d0dffdf.png)
+
+
 
 ### Testing
 Insert sufficient screen shots to illustrate that all the features work.
