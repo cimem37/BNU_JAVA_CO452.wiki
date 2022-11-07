@@ -27,6 +27,9 @@ The application has the following features:
 
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/5cc7622b7caec92a4557ed47a62bec6164152b2e/images/print%20songs%20tunes%20main%20code.png)
 
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/2df7a1fd7062eb31dc2bd56007d835c77d98a87b/images/adding%20song%20code%203.png)
+
+
 ### Testing
 Insert sufficient screen shots to illustrate that all the features work.
 
