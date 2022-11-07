@@ -81,26 +81,11 @@ Insert sufficient screen shots to illustrate that all the features work.
 ### Song list filtered based on user input of minimum play count / views successfully! /  Print a list of songs over a given number of plays (13)
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/bd33464ecede943fbc8c6443636444b0083a1df8/images/13.png)
 
-### Black Box Tests on Menu Choice
-
-You need to test all the valid choices in the menu such as 1 to 5 and a values < 1 and > 5, and
-a value that is not a valid integer.
-
-| Test  | Data  | Expected Result | Actual Result | Comment |
-|-------|-------|-----------------|---------------|---------|
-| Menu Choice | choice = 1 | Add Song Called | Add Song called | ok |
-| Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok |
-| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok |
-| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok |
-| Menu Choice | choice = 5 | Quit App | Quit App | ok |
-| Menu Choice | choice = 0 | Error Message | Error Message | and try again |
-| Menu Choice | choice = 6 | Error Message | Error Message | and try again |
-| Menu Choice | choice = "one" | Error Message | Error Message | and try again |
 
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Add Song | title="Title"<br/>artist="Artist"<br/>plays=99999 | Song added |  |  |
+| Add Song | title="Dragostea Din Tei"<br/>artist="O-Zone"<br/>plays=156000000 | Song added |  |  |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
