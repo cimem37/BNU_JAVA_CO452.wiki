@@ -18,16 +18,12 @@ The application has the following features:
 ### Removal tool from Songs.java page
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/beeef1eb09bea958384e62497759b944844f0725/images/removal%20song%20tool%20javatab2.png)
 
+### Get count code for filter function
+![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/cf924ceb1658ec85d7e0ce8b49ab372009477cc2/images/Get%20count%20tool%20for%20filter%20function%20on%20Song%20javatab%20page.png)
+
 ###Tunes main code 
 -Questions if you would like to see the Song list and displays after yes as input answer by terminal-
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/commit/5521f9d4320400a32e227c996c15d42d703a4473)
-
-
-
-
-
-### Get count code for filter function
-![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/cf924ceb1658ec85d7e0ce8b49ab372009477cc2/images/Get%20count%20tool%20for%20filter%20function%20on%20Song%20javatab%20page.png)
 
 ### Testing
 Insert sufficient screen shots to illustrate that all the features work.
