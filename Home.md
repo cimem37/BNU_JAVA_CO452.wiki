@@ -1,7 +1,7 @@
 Welcome to CW1 Assessment: Testing by Brunaldo Cimo 
 
 ## Song List App
-This is a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music. The basic application is able to store a list of song objects. Each song object can store the artist’s name, the song title and the current number of times the song has been played.  
+This java application is designed to be as a beta emulator to apps such as Spotify , YouTube music etc , it covers all 4 criteria that are addressed on CW1 assignment brief " 1) Add a new song to the list of songs ,  2) Remove a song from the list of songs , 3) Print a list of all the songs stored , 4) Print a list of songs over a given number of plays " It has be made user friendly for the terminal user although it has no Graphical User Interface (GUI) .
   
 ## Main Features
 
