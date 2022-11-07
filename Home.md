@@ -91,7 +91,7 @@ Insert sufficient screen shots to illustrate that all the features work.
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
 | Remove Song | Song name = The Final Countdown | song removed |  |  |
-| Remove Song | Song name = My mother told me | Error Message / no deletion |  |  |
+| Remove Song | Song name = My mother told me | Error Message / no deletion |  |This song was never on the list its logical that the system can not delete something thats not inside it's list  |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
