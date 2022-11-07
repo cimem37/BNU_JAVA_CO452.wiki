@@ -85,12 +85,12 @@ Insert sufficient screen shots to illustrate that all the features work.
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Add Song | title="Dragostea Din Tei"<br/>artist="O-Zone"<br/>plays=156000000 | Song added |  |  |
+| Add Song | title="Dragostea Din Tei"<br/>artist="O-Zone"<br/>play count=156000000 | Song added | Song was instantly added | The program's function is designed for such task |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Remove Song | Song name = The Final Countdown | song removed | The song was succesfully removed instantly  | The code functions so it can delte songs based on thier name given|
+| Remove Song | Song name = The Final Countdown | song removed | The song was succesfully removed instantly  | The code functions so it can delete songs based on their name given|
 | Remove Song | Song name = My mother told me | Error Message / no deletion | This song was not on list hence no removal |This song was never on the list its logical that the system can not delete something thats not inside it's list  |
 
 ### Black Box Tests on Print Songs
