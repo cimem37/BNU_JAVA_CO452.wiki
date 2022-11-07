@@ -96,10 +96,9 @@ Insert sufficient screen shots to illustrate that all the features work.
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Print All | choice=3 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000 | 2 Songs Printed |   |   |
-| Print Top Songs | plays = 0 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed |   |   |
+| Print Top Songs | plays = 1,000,000 | 11 Songs Printed | 11 total songs were printed  |   |
+| Print Top Songs | playcount = 1000000000 | 1 Songs Printed | 1 total song was print  |   |
+| Print Top Songs | play count = 30,000,000,000 | 9 Songs Printed |9 total songs were printed   |   |
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
