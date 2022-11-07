@@ -27,10 +27,13 @@ The application has the following features:
 
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/5cc7622b7caec92a4557ed47a62bec6164152b2e/images/print%20songs%20tunes%20main%20code.png)
 
+Adding song to list function
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/2df7a1fd7062eb31dc2bd56007d835c77d98a87b/images/adding%20song%20code%203.png)
 
+removing song from list function
 ![Print All Songs Screenshot](https://github.com/cimem37/BNU_JAVA_CO452/blob/2df7a1fd7062eb31dc2bd56007d835c77d98a87b/images/removing%20song%20code%204.png)
 
+Filter Song list based on minimum by user terminal input Number for view count function
 ![image](https://user-images.githubusercontent.com/76502749/200206010-ec387ace-f6f9-4d8c-b432-63ff5d0dffdf.png)
 
 
